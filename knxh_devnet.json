@@ -1,0 +1,20 @@
+{
+  "name": "Kneech Coin",
+  "symbol": "KNXH",
+  "description": "The utility token powering the Kneech Web3 Social Platform.",
+  "image": "https://kneech.in/icons/kneech-avatar.png",
+  "external_url": "https://kneech.in",
+  "attributes": [
+    { "trait_type": "Platform", "value": "Kneech" },
+    { "trait_type": "Utility", "value": "Rewards & Governance" }
+  ],
+  "properties": {
+    "category": "token",
+    "creators": [
+      {
+        "address": "9byZptNRVnTmvNJuxC3QEPaSSULXCAuDiadmcBScpV63",
+        "share": 100
+      }
+    ]
+  }
+}
